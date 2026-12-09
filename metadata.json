@@ -1,0 +1,6 @@
+{
+  "name": "Cypher Recorder",
+  "description": "Lightweight Windows 10 desktop screen and audio recorder built with Tauri, Rust, WASAPI, and FFmpeg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
